@@ -3,4 +3,4 @@
 
 
 
-colab 에 설치하는 경우는 아래 [링크](http://shakeratos.tistory.com/18) 참조
+colab 에 설치하는 경우는 [여기](http://shakeratos.tistory.com/18) 참조
