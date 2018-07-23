@@ -1,5 +1,5 @@
 파이선 3 점대 사용자께서는 pip install JPype1-py3 로 설치 또는
-[동영상](https://www.youtube.com/watch?v=yUImPXmYO7M&list=PLaTc2c6yEwmrmRyBUMsDDFk_FyLF9fARR)참조
+[corazzon.github]http://corazzon.github.io/Konlpy_JPype_install_struggle)참조
 
 
 
